@@ -211,8 +211,16 @@ function createRevenueChart(ctx) {
             labels: ['Year 1', 'Year 2', 'Year 3'],
             datasets: [
                 {
+                    label: 'Txn Fees (₹9/txn)',
+                    data: [32, 162, 324],
+                    backgroundColor: 'rgba(255,195,18,0.7)',
+                    borderColor: '#FFC312',
+                    borderWidth: 1,
+                    borderRadius: 6
+                },
+                {
                     label: 'SaaS / B2B Fees',
-                    data: [120, 525, 900],
+                    data: [98, 440, 740],
                     backgroundColor: 'rgba(0,212,170,0.7)',
                     borderColor: '#00D4AA',
                     borderWidth: 1,
@@ -220,7 +228,7 @@ function createRevenueChart(ctx) {
                 },
                 {
                     label: 'Interchange & APIs',
-                    data: [90, 375, 660],
+                    data: [80, 348, 560],
                     backgroundColor: 'rgba(0,136,255,0.7)',
                     borderColor: '#0088FF',
                     borderWidth: 1,
@@ -228,7 +236,7 @@ function createRevenueChart(ctx) {
                 },
                 {
                     label: 'Cross-sell & Lending',
-                    data: [90, 600, 1440],
+                    data: [90, 550, 1376],
                     backgroundColor: 'rgba(123,97,255,0.7)',
                     borderColor: '#7B61FF',
                     borderWidth: 1,

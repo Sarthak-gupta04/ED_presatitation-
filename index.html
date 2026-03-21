@@ -197,7 +197,7 @@
                                 <button class="choice-btn good" onclick="chooseAajPagar()">
                                     <i class="fas fa-shield-alt"></i>
                                     <span>Use AajPagar</span>
-                                    <small>Access your earned wages @ ₹0 cost</small>
+                                    <small>Access your earned wages @ just ₹9/txn</small>
                                 </button>
                             </div>
                         </div>
@@ -260,7 +260,7 @@
                                 <div class="debt-arrow green-arrow"><i class="fas fa-arrow-down"></i></div>
                                 <div class="debt-step good-step">
                                     <span class="debt-label">Interest / Fees Charged</span>
-                                    <span class="debt-val green">₹0 — ZERO!</span>
+                                    <span class="debt-val green">₹9 flat — no interest!</span>
                                 </div>
                                 <div class="debt-arrow green-arrow"><i class="fas fa-arrow-down"></i></div>
                                 <div class="debt-step good-step">
@@ -275,7 +275,7 @@
                             </div>
                             <div class="result-message good-msg">
                                 <i class="fas fa-heart"></i>
-                                You saved <strong id="apSaved">₹0</strong> in interest. That's money back in your pocket, every single month.
+                                You saved <strong id="apSaved">₹0</strong> vs loan sharks (just ₹9 flat fee). That's money back in your pocket, every single month.
                             </div>
                             <button class="game-btn restart-btn" onclick="resetGame()"><i class="fas fa-redo"></i> Try Again with Different Salary</button>
                         </div>
@@ -318,8 +318,8 @@
                 <div class="highlight-cards">
                     <div class="highlight-card green">
                         <i class="fas fa-rupee-sign"></i>
-                        <h4>₹0 Cost to Employee</h4>
-                        <p>Zero interest, zero fees, zero debt traps</p>
+                        <h4>₹9 Flat Fee — Lowest in India</h4>
+                        <p>No interest, no hidden charges, no debt traps</p>
                     </div>
                     <div class="highlight-card blue">
                         <i class="fas fa-shield-alt"></i>
@@ -329,7 +329,7 @@
                     <div class="highlight-card purple">
                         <i class="fas fa-building"></i>
                         <h4>Flexible B2B Models</h4>
-                        <p>Employer-sponsored or zero-cost ecosystem</p>
+                        <p>Employer-sponsored or low-cost ecosystem</p>
                     </div>
                 </div>
             </div>
@@ -403,7 +403,7 @@
                 <div class="bank-grid">
                     <div class="bank-card">
                         <div class="bank-card-icon"><i class="fas fa-user-plus"></i></div>
-                        <h4>₹0 Customer Acquisition</h4>
+                        <h4>Near-₹0 Customer Acquisition</h4>
                         <p>Banks spend ₹1,500–3,000 to acquire one salaried account. AajPagar delivers thousands of verified salaried customers for free.</p>
                     </div>
                     <div class="bank-card">
@@ -478,7 +478,7 @@
                         <h4>Employer-Sponsored Plan</h4>
                         <p>Employer subscribes at ₹50–100/employee/month. Premium analytics, white-labeling, and priority support included.</p>
                         <div class="deploy-tag">Best for: Enterprise & IT companies</div>
-                        <div class="deploy-revenue-hint"><i class="fas fa-coins"></i> Revenue: SaaS fees + all 5 backend streams</div>
+                        <div class="deploy-revenue-hint"><i class="fas fa-coins"></i> Revenue: SaaS fees + ₹9/txn + all 5 backend streams</div>
                     </div>
                     <div class="deploy-or">
                         <span>OR</span>
@@ -486,10 +486,10 @@
                     <div class="deploy-card">
                         <div class="deploy-model-tag model-b-tag">MODEL B</div>
                         <div class="deploy-icon free"><i class="fas fa-gift"></i></div>
-                        <h4>Zero-Cost Ecosystem</h4>
-                        <p>₹0 cost to employer and employee. Zero sales friction, rapid adoption. We monetize entirely through 5 backend revenue streams.</p>
+                        <h4>Low-Cost EWA</h4>
+                        <p>₹0 cost to employer. Employee pays just ₹9/txn — 64-82% cheaper than competitors. Low friction, rapid adoption. Plus 5 backend revenue streams on top.</p>
                         <div class="deploy-tag">Best for: SMEs, Manufacturing & Gig</div>
-                        <div class="deploy-revenue-hint"><i class="fas fa-coins"></i> Revenue: 5 backend streams (no SaaS fee)</div>
+                        <div class="deploy-revenue-hint"><i class="fas fa-coins"></i> Revenue: ₹9/txn fees + 5 backend streams</div>
                     </div>
                 </div>
                 <div class="deploy-bottom-line">
@@ -498,10 +498,30 @@
                 </div>
 
                 <!-- Unified Revenue Streams -->
-                <h3 class="rm-section-heading"><i class="fas fa-rupee-sign"></i> 6 Revenue Streams</h3>
+                <h3 class="rm-section-heading"><i class="fas fa-rupee-sign"></i> 7 Revenue Streams</h3>
                 <p class="rm-section-sub">Click any stream to see how the money flows, with real math.</p>
 
                 <div class="rm-accordion">
+                    <div class="rm-acc-item" onclick="toggleAccordion(this)">
+                        <div class="rm-acc-header">
+                            <span class="rv-tag interchange">Txn Fee</span>
+                            <span class="rm-acc-name">Per-Transaction Withdrawal Fee</span>
+                            <span class="rm-plan-badge both-badge">Model A & B</span>
+                            <span class="rm-acc-rate">₹9/txn</span>
+                            <i class="fas fa-chevron-down rm-acc-arrow"></i>
+                        </div>
+                        <div class="rm-acc-body">
+                            <p><strong>What:</strong> A flat ₹9 fee charged to the employee for each earned wage withdrawal. Transparent, predictable — 64-82% cheaper than any competitor.</p>
+                            <p><strong>How money flows:</strong> Employee → AajPagar (deducted at withdrawal from earned wages)</p>
+                            <div class="rm-math">
+                                <div class="rm-math-title"><i class="fas fa-calculator"></i> Example at 50,000 Users (30% active)</div>
+                                <div class="rm-math-row"><span>15,000 active × 2 txns/mo × ₹9</span><span class="green">= ₹2.7L/month</span></div>
+                                <div class="rm-math-row"><span>Annual revenue</span><span class="green">= ₹32.4L/year</span></div>
+                            </div>
+                            <p class="rm-note"><i class="fas fa-chart-line"></i> <strong>Scaling:</strong> At 500K users (30% active) = ₹3.24 Cr/year. Grows linearly with user base.</p>
+                        </div>
+                    </div>
+
                     <div class="rm-acc-item" onclick="toggleAccordion(this)">
                         <div class="rm-acc-header">
                             <span class="rv-tag saas">SaaS</span>
@@ -636,6 +656,7 @@
                             <div class="model-rev-label">MODEL A</div>
                             <h4>Employer-Sponsored</h4>
                             <div class="model-rev-streams">
+                                <div class="model-rev-row"><span>Txn Fees (₹9/txn)</span><span class="green">₹32L/yr</span></div>
                                 <div class="model-rev-row"><span>SaaS Fee</span><span class="green">₹90L/yr</span></div>
                                 <div class="model-rev-row"><span>Interchange</span><span class="green">₹72L/yr</span></div>
                                 <div class="model-rev-row"><span>Marketplace</span><span class="green">₹50L/yr</span></div>
@@ -643,13 +664,14 @@
                                 <div class="model-rev-row"><span>Float Income</span><span class="green">₹16L/yr</span></div>
                                 <div class="model-rev-row"><span>Referral</span><span class="green">₹40L/yr</span></div>
                             </div>
-                            <div class="model-rev-total"><span>Total (at 50K users)</span><span>₹3.4 Cr/yr</span></div>
-                            <p class="model-rev-note">Higher per-user revenue. Direct SaaS income stacks on top of all 5 backend streams.</p>
+                            <div class="model-rev-total"><span>Total (at 50K users)</span><span>₹3.72 Cr/yr</span></div>
+                            <p class="model-rev-note">Highest per-user revenue. SaaS + txn fees stack on top of all backend streams.</p>
                         </div>
                         <div class="model-rev-card model-b-card">
                             <div class="model-rev-label">MODEL B</div>
-                            <h4>Zero-Cost Ecosystem</h4>
+                            <h4>Low-Cost EWA</h4>
                             <div class="model-rev-streams">
+                                <div class="model-rev-row"><span>Txn Fees (₹9/txn)</span><span class="green">₹32L/yr</span></div>
                                 <div class="model-rev-row dimmed"><span>SaaS Fee</span><span>—</span></div>
                                 <div class="model-rev-row"><span>Interchange</span><span class="green">₹72L/yr</span></div>
                                 <div class="model-rev-row"><span>Marketplace</span><span class="green">₹50L/yr</span></div>
@@ -657,8 +679,8 @@
                                 <div class="model-rev-row"><span>Float Income</span><span class="green">₹16L/yr</span></div>
                                 <div class="model-rev-row"><span>Referral</span><span class="green">₹40L/yr</span></div>
                             </div>
-                            <div class="model-rev-total"><span>Total (at 50K users)</span><span>₹2.5 Cr/yr</span></div>
-                            <p class="model-rev-note">Faster employer adoption (zero cost). Compensates with volume — larger user base scales backend revenue.</p>
+                            <div class="model-rev-total"><span>Total (at 50K users)</span><span>₹2.82 Cr/yr</span></div>
+                            <p class="model-rev-note">Faster employer adoption (₹0 to employer). ₹9/txn + backend streams drive strong unit economics.</p>
                         </div>
                     </div>
                 </div>
@@ -690,7 +712,7 @@
 
                 <div class="insight-box" style="margin-top: 16px;">
                     <i class="fas fa-lightbulb"></i>
-                    <p><strong>The beauty:</strong> The employer picks whichever model fits their budget and culture. Model A gives us direct SaaS income stacked on top. Model B drives faster adoption and higher volume. Either way, 5 backend revenue streams activate — we earn from Day 1.</p>
+                    <p><strong>The beauty:</strong> The employer picks whichever model fits their budget and culture. Model A gives us SaaS + txn fee income stacked on top. Model B drives faster adoption with ₹9/txn to employee. Either way, 6 backend revenue streams activate — we earn from Day 1.</p>
                 </div>
             </div>
         </section>
@@ -746,7 +768,7 @@
                         </div>
                         <div class="vm-card">
                             <h4><i class="fas fa-bullseye"></i> Mission</h4>
-                            <p>Build a seamless, zero-cost wage access ecosystem to eradicate predatory lending and unlock instant liquidity.</p>
+                            <p>Build a seamless, low-cost wage access ecosystem to eradicate predatory lending and unlock instant liquidity for India's workforce.</p>
                         </div>
                         <div class="vm-card">
                             <h4><i class="fas fa-heart"></i> Core Values</h4>
@@ -1132,7 +1154,7 @@
                         </div>
                         <div class="seg-model-card model-b-border">
                             <div class="seg-model-tag seg-tag-b">MODEL B</div>
-                            <h4>Zero-Cost Ecosystem</h4>
+                            <h4>Low-Cost EWA</h4>
                             <div class="seg-model-stats">
                                 <div class="seg-model-stat">
                                     <i class="fas fa-building"></i>
@@ -1199,7 +1221,7 @@
                         </div>
                         <div class="seg-model-card model-b-border">
                             <div class="seg-model-tag seg-tag-b">MODEL B</div>
-                            <h4>Zero-Cost Ecosystem</h4>
+                            <h4>Low-Cost EWA</h4>
                             <div class="seg-model-stats">
                                 <div class="seg-model-stat">
                                     <i class="fas fa-building"></i>
@@ -1266,7 +1288,7 @@
                         </div>
                         <div class="seg-model-card model-b-border">
                             <div class="seg-model-tag seg-tag-b">MODEL B</div>
-                            <h4>Zero-Cost Ecosystem</h4>
+                            <h4>Low-Cost EWA</h4>
                             <div class="seg-model-stats">
                                 <div class="seg-model-stat">
                                     <i class="fas fa-building"></i>
@@ -1356,8 +1378,8 @@
                             </tr>
                             <tr class="row-good">
                                 <td><strong>AajPagar</strong></td>
-                                <td><strong>Zero-Cost EWA</strong></td>
-                                <td class="text-green"><strong>₹0</strong></td>
+                                <td><strong>Low-Cost EWA</strong></td>
+                                <td class="text-green"><strong>₹9/txn</strong></td>
                                 <td class="text-green"><strong>₹0 (Model B)</strong></td>
                                 <td class="text-green"><strong>None</strong></td>
                                 <td class="text-green"><strong>Frictionless</strong></td>
@@ -1446,7 +1468,7 @@
                             <div class="moat-num">02</div>
                             <div class="moat-title-block">
                                 <h4>Zero-CAC B2B2C Acquisition Loop</h4>
-                                <p class="moat-subtitle">Free for employer (Model B) turns HR departments into zero-cost distribution channels.</p>
+                                <p class="moat-subtitle">₹0 to employer (Model B) turns HR departments into low-friction distribution channels.</p>
                             </div>
                             <div class="moat-depth-wrap">
                                 <div class="moat-depth-label">Moat Depth</div>
@@ -1473,24 +1495,24 @@
                         <div class="moat-header">
                             <div class="moat-num">03</div>
                             <div class="moat-title-block">
-                                <h4>Absolute ₹0 Cost to End User</h4>
-                                <p class="moat-subtitle">Only platform offering ₹0 per withdrawal. Backend monetization via interchange & cross-selling.</p>
+                                <h4>Lowest Cost in Market — ₹9/txn</h4>
+                                <p class="moat-subtitle">64-82% cheaper than any competitor. ₹9 flat vs ₹25-50/txn industry standard.</p>
                             </div>
                             <div class="moat-depth-wrap">
                                 <div class="moat-depth-label">Moat Depth</div>
-                                <div class="moat-depth-track"><div class="moat-depth-fill" data-depth="90"></div></div>
-                                <div class="moat-depth-val">90%</div>
+                                <div class="moat-depth-track"><div class="moat-depth-fill" data-depth="85"></div></div>
+                                <div class="moat-depth-val">85%</div>
                             </div>
                             <i class="fas fa-chevron-down moat-chevron"></i>
                         </div>
                         <div class="moat-body">
                             <div class="moat-meta-row">
                                 <div class="moat-meta"><i class="fas fa-clock"></i> Time to Replicate<span>12–18 months</span></div>
-                                <div class="moat-meta"><i class="fas fa-shield-alt"></i> Competitor Gap<span>Every Indian EWA charges ₹20-50 per withdrawal — we charge ₹0</span></div>
+                                <div class="moat-meta"><i class="fas fa-shield-alt"></i> Competitor Gap<span>Indian EWAs charge ₹25-50/txn — we charge ₹9 (64-82% cheaper)</span></div>
                             </div>
                             <div class="moat-requirements">
                                 <div class="moat-req-title">Requirements Stack to Copy</div>
-                                <div class="moat-req-item"><i class="fas fa-check-circle"></i> 5+ backend revenue streams operational</div>
+                                <div class="moat-req-item"><i class="fas fa-check-circle"></i> 6+ backend revenue streams to subsidise low txn fee</div>
                                 <div class="moat-req-item"><i class="fas fa-check-circle"></i> Cross-sell insurance/credit marketplace live</div>
                                 <div class="moat-req-item"><i class="fas fa-check-circle"></i> Interchange on card/UPI at volume</div>
                                 <div class="moat-req-item"><i class="fas fa-check-circle"></i> Float income from escrow balances</div>
@@ -1560,7 +1582,7 @@
                     <h3 class="moat-fly-title">The AajPagar <span class="gradient-text">Flywheel</span></h3>
                     <div class="moat-flywheel">
                         <div class="fly-center"><i class="fas fa-infinity"></i><span>Self-<br>Reinforcing</span></div>
-                        <div class="fly-node" style="--i:0"><div class="fly-icon"><i class="fas fa-hand-holding-usd"></i></div><span>₹0 Cost</span></div>
+                        <div class="fly-node" style="--i:0"><div class="fly-icon"><i class="fas fa-hand-holding-usd"></i></div><span>₹9/txn</span></div>
                         <div class="fly-node" style="--i:1"><div class="fly-icon"><i class="fas fa-users"></i></div><span>Mass Adoption</span></div>
                         <div class="fly-node" style="--i:2"><div class="fly-icon"><i class="fas fa-database"></i></div><span>User Data</span></div>
                         <div class="fly-node" style="--i:3"><div class="fly-icon"><i class="fas fa-brain"></i></div><span>Better Underwriting</span></div>
@@ -1586,13 +1608,13 @@
                         </div>
                         <div class="moat-copy-card">
                             <div class="copy-verdict hard"><i class="fas fa-times-circle"></i> Very Hard</div>
-                            <h4>₹0 User Cost Model</h4>
-                            <p>Needs 5+ backend revenue streams operational simultaneously. Competitors built on per-txn fees can't pivot easily.</p>
+                            <h4>₹9 Low-Cost Model</h4>
+                            <p>Needs 6+ backend revenue streams to subsidise ₹9/txn pricing. Competitors charging ₹25-50/txn can't drop to ₹9 without revenue redesign.</p>
                         </div>
                         <div class="moat-copy-card">
                             <div class="copy-verdict medium"><i class="fas fa-exclamation-circle"></i> Hard</div>
-                            <h4>Zero-CAC B2B2C Loop</h4>
-                            <p>Requires rethinking entire go-to-market. Competitors charging employers ₹20-50/user can't offer free without revenue redesign.</p>
+                            <h4>Near-Zero CAC B2B2C Loop</h4>
+                            <p>Requires rethinking entire go-to-market. Competitors charging employers ₹20-50/user can't match our ₹0-to-employer model without revenue redesign.</p>
                         </div>
                         <div class="moat-copy-card">
                             <div class="copy-verdict medium"><i class="fas fa-exclamation-circle"></i> Moderate</div>
@@ -1701,9 +1723,9 @@
                 <div class="pricing-cards">
                     <div class="pricing-card featured">
                         <div class="pricing-badge">Most Popular</div>
-                        <h3>Model B: Zero-Cost Ecosystem</h3>
+                        <h3>Model B: Low-Cost EWA</h3>
                         <div class="pricing-target">For SME & Cost-Sensitive Mfg.</div>
-                        <div class="pricing-amount">₹0 <span>to both employer & employee</span></div>
+                        <div class="pricing-amount">₹9/txn <span>to employee · ₹0 to employer</span></div>
                         <ul>
                             <li><i class="fas fa-check"></i> Core EWA app</li>
                             <li><i class="fas fa-check"></i> Basic HR dashboard</li>
@@ -1711,7 +1733,7 @@
                             <li><i class="fas fa-check"></i> AajPagar RuPay Card</li>
                         </ul>
                         <div class="pricing-revenue">
-                            <strong>Revenue:</strong> RuPay interchange + 20% commission on cross-sells + ₹100/ping credit API
+                            <strong>Revenue:</strong> ₹9/txn fee + RuPay interchange + 20% commission on cross-sells + ₹100/ping credit API
                         </div>
                     </div>
                     <div class="pricing-card">
@@ -1725,7 +1747,7 @@
                             <li><i class="fas fa-check"></i> Dedicated account manager</li>
                         </ul>
                         <div class="pricing-revenue">
-                            <strong>Revenue:</strong> Direct SaaS + standard cross-sell commissions
+                            <strong>Revenue:</strong> Direct SaaS + ₹9/txn fee + standard cross-sell commissions
                         </div>
                     </div>
                     <div class="pricing-card">
@@ -2714,6 +2736,8 @@
                         <div class="fin-d fy1 active">
                             <div class="fin-th"><span>Particulars</span><span>₹ Cr</span><span>%</span></div>
                             <div class="fin-r rev"><span>Revenue</span><span>3.00</span><span>100</span></div>
+                            <div class="fin-r ind"><span>Txn Fee Revenue (₹9/txn)</span><span>0.32</span><span>11</span></div>
+                            <div class="fin-r ind"><span>Other Revenue Streams</span><span>2.68</span><span>89</span></div>
                             <div class="fin-r exp"><span>COGS</span><span>(1.11)</span><span>37</span></div>
                             <div class="fin-r sub"><span>Gross Profit</span><span>1.89</span><span class="pos">63</span></div>
                             <div class="fin-r exp ind"><span>Salaries & Wages</span><span>(1.20)</span><span>40</span></div>
@@ -2732,6 +2756,8 @@
                         <div class="fin-d fy2">
                             <div class="fin-th"><span>Particulars</span><span>₹ Cr</span><span>%</span></div>
                             <div class="fin-r rev"><span>Revenue</span><span>15.00</span><span>100</span></div>
+                            <div class="fin-r ind"><span>Txn Fee Revenue (₹9/txn)</span><span>1.62</span><span>11</span></div>
+                            <div class="fin-r ind"><span>Other Revenue Streams</span><span>13.38</span><span>89</span></div>
                             <div class="fin-r exp"><span>COGS</span><span>(4.50)</span><span>30</span></div>
                             <div class="fin-r sub"><span>Gross Profit</span><span>10.50</span><span class="pos">70</span></div>
                             <div class="fin-r exp ind"><span>Salaries & Wages</span><span>(3.50)</span><span>23</span></div>
@@ -2750,6 +2776,8 @@
                         <div class="fin-d fy3">
                             <div class="fin-th"><span>Particulars</span><span>₹ Cr</span><span>%</span></div>
                             <div class="fin-r rev"><span>Revenue</span><span>30.00</span><span>100</span></div>
+                            <div class="fin-r ind"><span>Txn Fee Revenue (₹9/txn)</span><span>3.24</span><span>11</span></div>
+                            <div class="fin-r ind"><span>Other Revenue Streams</span><span>26.76</span><span>89</span></div>
                             <div class="fin-r exp"><span>COGS</span><span>(7.50)</span><span>25</span></div>
                             <div class="fin-r sub"><span>Gross Profit</span><span>22.50</span><span class="pos">75</span></div>
                             <div class="fin-r exp ind"><span>Salaries & Wages</span><span>(5.50)</span><span>18</span></div>
@@ -2854,6 +2882,7 @@
                             <div class="fin-th"><span>Particulars</span><span>₹ Cr</span></div>
                             <div class="fin-r sec-hd"><span>OPERATING ACTIVITIES</span><span></span></div>
                             <div class="fin-r ind"><span>Net Profit</span><span class="neg-val">(0.53)</span></div>
+                            <div class="fin-r ind"><span>Memo: Txn Fee Collections (included in revenue)</span><span>0.32</span></div>
                             <div class="fin-r ind"><span>(+) Depreciation</span><span>0.05</span></div>
                             <div class="fin-r ind"><span>Working Capital Chg.</span><span>(0.42)</span></div>
                             <div class="fin-r sub"><span>Operating CF</span><span class="neg-val">(0.90)</span></div>
@@ -2872,6 +2901,7 @@
                             <div class="fin-th"><span>Particulars</span><span>₹ Cr</span></div>
                             <div class="fin-r sec-hd"><span>OPERATING ACTIVITIES</span><span></span></div>
                             <div class="fin-r ind"><span>Net Profit</span><span>2.25</span></div>
+                            <div class="fin-r ind"><span>Memo: Txn Fee Collections (included in revenue)</span><span>1.62</span></div>
                             <div class="fin-r ind"><span>(+) Depreciation</span><span>0.15</span></div>
                             <div class="fin-r ind"><span>Working Capital Chg.</span><span>(0.90)</span></div>
                             <div class="fin-r sub"><span>Operating CF</span><span class="pos-val">1.50</span></div>
@@ -2890,6 +2920,7 @@
                             <div class="fin-th"><span>Particulars</span><span>₹ Cr</span></div>
                             <div class="fin-r sec-hd"><span>OPERATING ACTIVITIES</span><span></span></div>
                             <div class="fin-r ind"><span>Net Profit</span><span>8.36</span></div>
+                            <div class="fin-r ind"><span>Memo: Txn Fee Collections (included in revenue)</span><span>3.24</span></div>
                             <div class="fin-r ind"><span>(+) Depreciation</span><span>0.30</span></div>
                             <div class="fin-r ind"><span>Working Capital Chg.</span><span>(2.00)</span></div>
                             <div class="fin-r sub"><span>Operating CF</span><span class="pos-val">6.66</span></div>
@@ -2912,24 +2943,27 @@
                     <div class="fin-streams-grid">
                         <div class="fin-stream-col">
                             <div class="fin-stream-yr">Year 1 — ₹3 Cr</div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">SaaS / B2B Fees</span><div class="fin-bar-track"><div class="fin-bar-fill saas" style="width:40%"></div></div><span class="fin-bar-val">₹1.20 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Interchange / Card</span><div class="fin-bar-track"><div class="fin-bar-fill intc" style="width:30%"></div></div><span class="fin-bar-val">₹0.90 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Cross-sell / Insurance</span><div class="fin-bar-track"><div class="fin-bar-fill xsell" style="width:20%"></div></div><span class="fin-bar-val">₹0.60 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Lending Commission</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:10%"></div></div><span class="fin-bar-val">₹0.30 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Txn Fees (₹9/txn)</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:11%"></div></div><span class="fin-bar-val">₹0.32 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">SaaS / B2B Fees</span><div class="fin-bar-track"><div class="fin-bar-fill saas" style="width:36%"></div></div><span class="fin-bar-val">₹1.08 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Interchange / Card</span><div class="fin-bar-track"><div class="fin-bar-fill intc" style="width:27%"></div></div><span class="fin-bar-val">₹0.80 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Cross-sell / Insurance</span><div class="fin-bar-track"><div class="fin-bar-fill xsell" style="width:18%"></div></div><span class="fin-bar-val">₹0.55 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Lending Commission</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:8%"></div></div><span class="fin-bar-val">₹0.25 Cr</span></div>
                         </div>
                         <div class="fin-stream-col">
                             <div class="fin-stream-yr">Year 2 — ₹15 Cr</div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">SaaS / B2B Fees</span><div class="fin-bar-track"><div class="fin-bar-fill saas" style="width:35%"></div></div><span class="fin-bar-val">₹5.25 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Interchange / Card</span><div class="fin-bar-track"><div class="fin-bar-fill intc" style="width:25%"></div></div><span class="fin-bar-val">₹3.75 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Cross-sell / Insurance</span><div class="fin-bar-track"><div class="fin-bar-fill xsell" style="width:25%"></div></div><span class="fin-bar-val">₹3.75 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Lending Commission</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:15%"></div></div><span class="fin-bar-val">₹2.25 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Txn Fees (₹9/txn)</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:11%"></div></div><span class="fin-bar-val">₹1.62 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">SaaS / B2B Fees</span><div class="fin-bar-track"><div class="fin-bar-fill saas" style="width:31%"></div></div><span class="fin-bar-val">₹4.60 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Interchange / Card</span><div class="fin-bar-track"><div class="fin-bar-fill intc" style="width:23%"></div></div><span class="fin-bar-val">₹3.48 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Cross-sell / Insurance</span><div class="fin-bar-track"><div class="fin-bar-fill xsell" style="width:24%"></div></div><span class="fin-bar-val">₹3.55 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Lending Commission</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:12%"></div></div><span class="fin-bar-val">₹1.75 Cr</span></div>
                         </div>
                         <div class="fin-stream-col">
                             <div class="fin-stream-yr">Year 3 — ₹30 Cr</div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">SaaS / B2B Fees</span><div class="fin-bar-track"><div class="fin-bar-fill saas" style="width:30%"></div></div><span class="fin-bar-val">₹9.00 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Interchange / Card</span><div class="fin-bar-track"><div class="fin-bar-fill intc" style="width:22%"></div></div><span class="fin-bar-val">₹6.60 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Cross-sell / Insurance</span><div class="fin-bar-track"><div class="fin-bar-fill xsell" style="width:28%"></div></div><span class="fin-bar-val">₹8.40 Cr</span></div>
-                            <div class="fin-bar-row"><span class="fin-bar-lbl">Lending Commission</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:20%"></div></div><span class="fin-bar-val">₹6.00 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Txn Fees (₹9/txn)</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:11%"></div></div><span class="fin-bar-val">₹3.24 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">SaaS / B2B Fees</span><div class="fin-bar-track"><div class="fin-bar-fill saas" style="width:27%"></div></div><span class="fin-bar-val">₹8.20 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Interchange / Card</span><div class="fin-bar-track"><div class="fin-bar-fill intc" style="width:19%"></div></div><span class="fin-bar-val">₹5.60 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Cross-sell / Insurance</span><div class="fin-bar-track"><div class="fin-bar-fill xsell" style="width:27%"></div></div><span class="fin-bar-val">₹8.00 Cr</span></div>
+                            <div class="fin-bar-row"><span class="fin-bar-lbl">Lending Commission</span><div class="fin-bar-track"><div class="fin-bar-fill lend" style="width:16%"></div></div><span class="fin-bar-val">₹4.96 Cr</span></div>
                         </div>
                     </div>
                 </div>
@@ -3102,7 +3136,7 @@
                         <div class="eco-icon"><i class="fas fa-hand-holding-usd"></i></div>
                         <div class="eco-label">Blended ARPU</div>
                         <div class="eco-value">₹600/yr</div>
-                        <div class="eco-note">SaaS + Interchange + Cross-sell</div>
+                        <div class="eco-note">Txn Fees + SaaS + Interchange + Cross-sell</div>
                     </div>
                     <div class="eco-card">
                         <div class="eco-icon"><i class="fas fa-bullhorn"></i></div>
@@ -3158,7 +3192,7 @@
                         <div class="risk-level low">LOW</div>
                         <h4>B2B Sales Cycle Length</h4>
                         <p>Enterprise HR departments slow to adopt.</p>
-                        <div class="risk-mitigation"><strong>Mitigation:</strong> Model B (₹0 cost) eliminates CFO budget friction; "sandbox pilot" approach.</div>
+                        <div class="risk-mitigation"><strong>Mitigation:</strong> Model B (₹0 to employer, ₹9/txn to employee) eliminates CFO budget friction; "sandbox pilot" approach.</div>
                     </div>
                 </div>
             </div>
@@ -3273,7 +3307,7 @@
                         </div>
                         <div class="pf-detail" data-force="substitutes">
                             <div class="pf-detail-hd"><i class="fas fa-exchange-alt"></i> Substitutes — <span class="mixed">High availability, Low utility</span></div>
-                            <p>Loan sharks & credit cards exist but can't compete with ₹0 cost + zero CIBIL impact. Fundamentally different value.</p>
+                            <p>Loan sharks & credit cards exist but can't compete with ₹9/txn flat fee + zero CIBIL impact. Fundamentally different value.</p>
                         </div>
                         <div class="pf-detail" data-force="buyers">
                             <div class="pf-detail-hd"><i class="fas fa-users"></i> Buyer Power — <span class="low">Low</span></div>
@@ -3281,7 +3315,7 @@
                         </div>
                         <div class="pf-detail" data-force="rivalry">
                             <div class="pf-detail-hd"><i class="fas fa-chess"></i> Competitive Rivalry — <span class="mod">Moderate</span></div>
-                            <p>Refyne/Jify exist but charge fees. Our zero-cost model disrupts pricing, creating a new competitive dynamic.</p>
+                            <p>Refyne/Jify charge ₹25-50/txn. Our ₹9/txn model undercuts pricing by 64-82%, creating a new competitive dynamic.</p>
                         </div>
                     </div>
                 </div>
@@ -3298,7 +3332,7 @@
                                     <h4>Market Penetration</h4>
                                     <div class="ansoff-q-when">Year 1–2</div>
                                     <div class="ansoff-q-detail">
-                                        <p>Deploy zero-cost EWA across Tier 1 & 2 hubs. Onboard 50K→250K users via enterprise sales.</p>
+                                        <p>Deploy low-cost EWA (₹9/txn) across Tier 1 & 2 hubs. Onboard 50K→250K users via enterprise sales.</p>
                                         <div class="ansoff-q-metrics"><span>50K → 250K Users</span><span>Risk: Low</span></div>
                                     </div>
                                     <div class="ansoff-path-arrow">→</div>
@@ -3365,7 +3399,7 @@
                             <div class="swot-q str" onclick="toggleSwotQ(this)">
                                 <div class="swot-q-hd"><i class="fas fa-arrow-up"></i> Strengths <span class="swot-count">4</span></div>
                                 <div class="swot-q-items">
-                                    <div class="swot-item"><i class="fas fa-check"></i> ₹0 cost to employee & employer</div>
+                                    <div class="swot-item"><i class="fas fa-check"></i> ₹9/txn — lowest cost EWA in India</div>
                                     <div class="swot-item"><i class="fas fa-check"></i> Deterministic underwriting (near-zero default)</div>
                                     <div class="swot-item"><i class="fas fa-check"></i> RBI/DPDPA compliant from day one</div>
                                     <div class="swot-item"><i class="fas fa-check"></i> DPI-native (UPI/RuPay/ONDC)</div>
@@ -3464,7 +3498,7 @@
                             <div class="bo-side-items">
                                 <div class="bo-si"><span class="bo-ck">✓</span> Capturing 95% "credit-invisible" workforce</div>
                                 <div class="bo-si"><span class="bo-ck">✓</span> Eliminating HR fees entirely (Model B)</div>
-                                <div class="bo-si"><span class="bo-ck">✓</span> ₹0 per withdrawal — backend monetization</div>
+                                <div class="bo-si"><span class="bo-ck">✓</span> ₹9/txn vs ₹25-50/txn — 64-82% cheaper + backend monetization</div>
                                 <div class="bo-si"><span class="bo-ck">✓</span> Zero-CAC via enterprise distribution</div>
                             </div>
                         </div>
@@ -3579,7 +3613,7 @@
                     </div>
                 </div>
                 <div class="tagline-final">
-                    <em>"Zero-cost liquidity for the employee, zero-cost retention for the employer."</em>
+                    <em>"Affordable liquidity for the employee, zero-cost retention for the employer."</em>
                 </div>
             </div>
         </section>

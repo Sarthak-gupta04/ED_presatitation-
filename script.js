@@ -328,15 +328,17 @@ function chooseAajPagar() {
 
     const earned = Math.round(gameSalary * 0.5); // 15 of 30 days
     const takeHome = gameSalary - gameShortfall;
+    const txnFee = 9; // ₹9 flat fee per withdrawal
 
     document.getElementById('apEarned').textContent = '₹' + earned.toLocaleString('en-IN') + ' earned';
     document.getElementById('apWithdrew').textContent = '₹' + gameShortfall.toLocaleString('en-IN');
     document.getElementById('apPayday').textContent = '₹' + Math.max(0, takeHome).toLocaleString('en-IN') + ' take-home';
 
-    // Interest saved (same calc as loan shark)
+    // Show flat fee saved vs loan shark interest
     const interestRate = (300 / 365) * 15 / 100;
-    const saved = Math.round(gameShortfall * interestRate);
-    document.getElementById('apSaved').textContent = '₹' + saved.toLocaleString('en-IN');
+    const loanSharkInterest = Math.round(gameShortfall * interestRate);
+    const saved = loanSharkInterest - txnFee;
+    document.getElementById('apSaved').textContent = '₹' + Math.max(0, saved).toLocaleString('en-IN');
 
     document.getElementById('gameStep3B').scrollIntoView({ behavior: 'smooth', block: 'center' });
 }
@@ -373,7 +375,7 @@ function updateCompCalc() {
         { name: 'Credit Cards', apr: 39, cls: 'bad', badge: '' },
         { name: 'Loan Apps', apr: 30, cls: 'mid', badge: '' },
         { name: 'Indian EWA', apr: 0, flatPerTxn: 37.5, txnPerMonth: 2, cls: 'okay', badge: '' },
-        { name: 'AajPagar', apr: 0, flatPerTxn: 0, cls: 'best', badge: '₹0 Cost' }
+        { name: 'AajPagar', apr: 0, flatPerTxn: 9, txnPerMonth: 2, cls: 'best', badge: 'Lowest Cost' }
     ];
 
     const results = document.getElementById('compCalcResults');
@@ -558,6 +560,7 @@ function updateCalc() {
 
     // Shared backend streams (apply to both models)
     const activeUsers = Math.round(emp * 0.3);
+    const txnFees = activeUsers * 2 * 9 * 12; // ₹9/txn × 2 txns/mo × 12
     const interchange = Math.round(activeUsers * 8000 * 12 * 0.005);
     const marketplace = Math.round(emp * 0.08 * 99 * 12 * 0.20) + Math.round(emp * 0.03 * 500 * 12 * 0.15);
     const creditPings = Math.round((emp / 10000) * 2000 * 3);
@@ -566,15 +569,19 @@ function updateCalc() {
     const floatIncome = Math.round(monthlyPayroll * 0.065 * (3/365) * 12);
     const referral = Math.round(emp * 0.15 * 350);
 
-    // Model A: SaaS + all backend
+    // Model A: SaaS + txn fees + all backend
     const saasA = emp * 75 * 12;
-    const totalA = saasA + interchange + marketplace + creditAPI + floatIncome + referral;
+    const totalA = saasA + txnFees + interchange + marketplace + creditAPI + floatIncome + referral;
 
-    // Model B: No SaaS, backend only
-    const totalB = interchange + marketplace + creditAPI + floatIncome + referral;
+    // Model B: Txn fees + backend only (no SaaS)
+    const totalB = txnFees + interchange + marketplace + creditAPI + floatIncome + referral;
 
     const resultsA = document.getElementById('calcResultsA');
     resultsA.innerHTML = `
+        <div class="rm-calc-item">
+            <div class="rm-calc-item-label">Txn Fees (₹9/txn)</div>
+            <div class="rm-calc-item-val">${formatINR(txnFees)}</div>
+        </div>
         <div class="rm-calc-item">
             <div class="rm-calc-item-label">SaaS Fee</div>
             <div class="rm-calc-item-val">${formatINR(saasA)}</div>
@@ -603,6 +610,10 @@ function updateCalc() {
 
     const resultsB = document.getElementById('calcResultsB');
     resultsB.innerHTML = `
+        <div class="rm-calc-item">
+            <div class="rm-calc-item-label">Txn Fees (₹9/txn)</div>
+            <div class="rm-calc-item-val">${formatINR(txnFees)}</div>
+        </div>
         <div class="rm-calc-item dimmed">
             <div class="rm-calc-item-label">SaaS Fee</div>
             <div class="rm-calc-item-val">—</div>
